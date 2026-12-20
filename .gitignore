@@ -1,0 +1,24 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# local data and vector storage
+qdrant_data/
+ollama_data/
+data/*
+!data/sample_public_doc.md
+!data/.gitkeep
+
+# misc
+.DS_Store
+*.log
